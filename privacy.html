@@ -1,93 +1,148 @@
-Privacy Policy – Health Data Export
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Health Data Export</title>
+<style>
+  :root { --bg:#ffffff; --fg:#1c1b1f; --muted:#5f6368; --accent:#1565c0; --rule:#e2e4ea; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121318; --fg:#e8e9ef; --muted:#a6abb8; --accent:#8ab4f8; --rule:#2c2f38; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:1.8rem; margin:0 0 8px; }
+  h2 { font-size:1.25rem; margin:36px 0 8px; padding-top:16px; border-top:1px solid var(--rule); }
+  h3 { font-size:1.05rem; margin:20px 0 4px; }
+  .meta { color:var(--muted); margin:0; }
+  a { color:var(--accent); }
+  ul { padding-left:22px; }
+  .note { border-left:3px solid var(--accent); padding:4px 12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy – Health Data Export</h1>
+<p class="meta">Effective date: 2026-12-06 (previous version: 2026-02-20)</p>
+<p class="meta">Developer: Teqxnology (“we”, “us”, “our”)</p>
+<p class="meta">Contact: <a href="mailto:teqxnology@gmail.com">teqxnology@gmail.com</a></p>
 
-Effective date: 2026-02-20
+<p>Health Data Export helps you export your health information from Health Connect to your Google Sheets account and/or to CSV files on your device. If you turn it on, the optional AI Insights feature also writes short summaries of your health data (see section 1e).</p>
 
-Developer: Teqxnology (“we”, “us”, “our”)
+<h2>1) Information We Collect</h2>
 
-Contact: teqxnology@gmail.com
+<h3>a) Health data (via Health Connect)</h3>
+<p>If you grant permission, the app can read health data from Health Connect, such as:</p>
+<ul>
+  <li>Activity (e.g., steps, distance, calories, exercise sessions)</li>
+  <li>Body measurements (e.g., weight, body fat, height)</li>
+  <li>Sleep information</li>
+  <li>Vitals (e.g., heart rate, blood pressure, blood glucose), if you enable and export them</li>
+  <li>Nutrition, hydration and cycle tracking data, if you enable and export them</li>
+</ul>
+<p>Health data is processed on your device and exported only to destinations you choose (e.g., your Google Sheet or CSV files). We do not collect or receive your health records on our own servers. The only exception is the optional AI Insights feature: if you turn it on, summary figures computed from your health data are sent as described in section 1e.</p>
 
-Health Data Export helps you export your health information from Health Connect to your Google Sheets account and/or to CSV files on your device.
-1) Information We Collect
-a) Health data (via Health Connect)
+<h3>b) Google account information</h3>
+<p>If you connect Google, the app uses Google Sign-In to access your Google account for the purpose of exporting data to Google Sheets.</p>
+<p>The app may access:</p>
+<ul>
+  <li>Your selected Google account email address (to identify the signed-in account)</li>
+  <li>Permission to create/update spreadsheets you select</li>
+</ul>
+<p>Your Google account information is never sent to us or to the AI Insights service.</p>
 
-If you grant permission, the app can read health data from Health Connect, such as:
+<h3>c) App settings and preferences (stored locally)</h3>
+<p>The app stores certain settings on your device, such as:</p>
+<ul>
+  <li>Which data types you selected for export</li>
+  <li>Spreadsheet ID (if entered)</li>
+  <li>Export frequency settings (if enabled)</li>
+  <li>Last export timestamps</li>
+  <li>Purchase status/entitlement (if you purchase premium features)</li>
+  <li>If you use AI Insights: your goals, your goal note, your consent choice and your past insights</li>
+</ul>
+<p>These settings are stored locally on your device.</p>
 
-    Activity (e.g., steps, distance, calories, exercise sessions)
-    Body measurements (e.g., weight, body fat, height)
-    Sleep information
-    Vitals (e.g., heart rate, blood pressure, blood glucose), if you enable and export them
-    Nutrition and cycle tracking data, if you enable and export them
+<h3>d) Billing information (Premium features)</h3>
+<p>If you purchase premium features (such as Auto Export or AI Insights), purchases are processed by Google Play Billing. We do not receive your payment card information. Google may share limited purchase status information (e.g., whether the purchase is active) with the app to enable the feature. For AI Insights, our server sends your Google Play purchase token to Google to check that your subscription is active.</p>
 
-We do not collect or receive this health data on our own servers. Health data is processed on your device and exported only to destinations you choose (e.g., your Google Sheet).
-b) Google account information
+<h3>e) AI Insights (optional)</h3>
+<p>AI Insights is an optional, paid feature that writes a short summary of your health and fitness data. It is off until you agree to it in the app.</p>
+<ul>
+  <li><strong>What is sent.</strong> The app computes summary figures on your phone from the Health Connect data types you chose to export, such as average daily steps, average sleep duration and sleep stages, average resting heart rate and heart rate variability, weight change, workouts, distance, calories, hydration and nutrition, compared with the previous period. It also sends the goals and goal note you enter.</li>
+  <li><strong>What is never sent.</strong> Your individual Health Connect records, exact times, name, email address, Google account, spreadsheet, location or device identifiers.</li>
+  <li><strong>Where it goes.</strong> The summary is sent over an encrypted connection (HTTPS) to our server, which runs on Cloudflare, and from there to Anthropic, PBC, whose Claude AI writes your insight. The insight is sent back to your phone.</li>
+  <li><strong>App check.</strong> To protect the service, the app also sends a Google Play Integrity token, which our server checks with Google to confirm the request comes from the genuine app.</li>
+</ul>
 
-If you connect Google, the app uses Google Sign-In to access your Google account for the purpose of exporting data to Google Sheets.
+<h2>2) How We Use Information</h2>
+<p>We use the information described above to:</p>
+<ul>
+  <li>Read health data from Health Connect (only when you grant permission)</li>
+  <li>Export that data to your Google Sheet or CSV files</li>
+  <li>Display export status and last export times</li>
+  <li>Enable premium features you have purchased</li>
+  <li>Write the AI insights you request, if you turned on AI Insights, and apply its usage limits</li>
+  <li>Improve app stability (e.g., showing errors if export fails)</li>
+</ul>
+<p>We do not use your health data for advertising, and we do not use it to decide credit, insurance, lending or employment.</p>
 
-The app may access:
+<h2>3) Data Sharing and Disclosure</h2>
 
-    Your selected Google account email address (to identify the signed-in account)
-    Permission to create/update spreadsheets you select
+<h3>a) Google Sheets (your account)</h3>
+<p>If you use the Google Sheets export feature, data is sent to Google and stored in the spreadsheet you specify, under your Google account, subject to Google’s privacy policy and account settings.</p>
 
-c) App settings and preferences (stored locally)
+<h3>b) Service providers for AI Insights</h3>
+<p>If you turn on AI Insights, the summary described in section 1e is processed on our behalf by:</p>
+<ul>
+  <li><strong>Cloudflare, Inc.</strong>, which hosts our server.</li>
+  <li><strong>Anthropic, PBC</strong>, which provides the Claude AI that writes your insight. Anthropic processes this data under its Data Processing Addendum, may not train its models on it, and deletes it within 30 days, except where it must keep it longer to enforce its usage policy or to comply with the law.</li>
+  <li><strong>Google</strong>, which confirms your subscription and the app’s integrity (purchase and integrity tokens only, no health data).</li>
+</ul>
+<p>We share health data with these providers only with your explicit consent, given in the app before your first insight.</p>
 
-The app stores certain settings on your device, such as:
+<h3>c) No sale of personal data</h3>
+<p>We do not sell your personal data or health data.</p>
 
-    Which data types you selected for export
-    Spreadsheet ID (if entered)
-    Export frequency settings (if enabled)
-    Last export timestamps
-    Purchase status/entitlement (if you purchase premium features)
+<h3>d) No analytics or advertising</h3>
+<p>We do not share your health data with third-party analytics or advertising networks or with data brokers. No person at Teqxnology reads your health data.</p>
 
-These settings are stored locally on your device.
-d) Billing information (Premium feature)
+<h2>4) Data Storage and Retention</h2>
+<ul>
+  <li>Health data is processed on-device and exported to your chosen destination.</li>
+  <li>The app stores settings, goals and past insights locally on your device until you delete them, uninstall the app or clear app data.</li>
+  <li>Exported data remains in your Google Sheet and/or CSV files until you delete it.</li>
+  <li>AI Insights: our server does not store your summaries or insights. It keeps only a count of how many insights you used today and this month, under a random identifier, to apply usage limits. Anthropic deletes the data it receives within 30 days, as described in section 3b.</li>
+</ul>
 
-If you purchase premium features (such as Auto Export), purchases are processed by Google Play Billing. We do not receive your payment card information. Google may share limited purchase status information (e.g., whether the purchase is active) with the app to enable the feature.
-2) How We Use Information
+<h2>5) Your Choices and Controls</h2>
+<p>You can:</p>
+<ul>
+  <li>Grant or revoke Health Connect permissions at any time in Health Connect settings</li>
+  <li>Disconnect your Google account using your device’s Google account settings or by revoking access in your Google Account</li>
+  <li>Delete exported spreadsheets/rows and CSV files at any time</li>
+  <li>Turn AI Insights off at any time in the app (Settings → Insights); no data is sent while it is off</li>
+  <li>Use “Delete my AI data” in the app to delete your saved insights, goals and goal note from your phone and your usage counters from our server</li>
+  <li>Email us at <a href="mailto:teqxnology@gmail.com">teqxnology@gmail.com</a> to ask about or delete your data</li>
+  <li>Uninstall the app to remove locally stored preferences</li>
+</ul>
 
-We use the information described above to:
+<h2>6) Security</h2>
+<p>We take reasonable measures to protect information processed by the app. Data sent by the app to Google Sheets and to the AI Insights service is encrypted in transit (HTTPS). However, no method of electronic storage or transmission is 100% secure. You are responsible for securing access to your device and your Google account.</p>
 
-    Read health data from Health Connect (only when you grant permission)
-    Export that data to your Google Sheet or CSV files
-    Display export status and last export times
-    Enable premium features you have purchased
-    Improve app stability (e.g., showing errors if export fails)
+<h2>7) Not Medical Advice</h2>
+<p>Health Data Export and its AI insights are for general wellness only. The app is not a medical device and does not diagnose, treat, cure or prevent any medical condition. Talk to a healthcare professional for medical advice, diagnosis or treatment.</p>
 
-3) Data Sharing and Disclosure
-a) Google Sheets (your account)
+<h2>8) Children’s Privacy</h2>
+<p>This app is not intended for children under the age of 13 (or the minimum age required in your jurisdiction). We do not knowingly collect personal information from children.</p>
 
-If you use the Google Sheets export feature, data is sent to Google and stored in the spreadsheet you specify, under your Google account, subject to Google’s privacy policy and account settings.
-b) No sale of personal data
+<h2>9) US State Health Privacy Laws</h2>
+<p>Residents of Washington, Nevada and other states with consumer health data laws can read our <a href="consumer-health-privacy.html">Consumer Health Data Privacy Policy</a>.</p>
 
-We do not sell your personal data or health data.
-c) No third-party analytics by default
+<h2>10) Changes to This Policy</h2>
+<p>We may update this Privacy Policy from time to time. We will update the “Effective date” above and, where appropriate, provide additional notice within the app or on the store listing.</p>
 
-We do not share your health data with third-party analytics or advertising networks.
-4) Data Storage and Retention
-
-    Health data is processed on-device and exported to your chosen destination.
-    The app stores settings locally on your device until you uninstall the app or clear app data.
-    Exported data remains in your Google Sheet and/or CSV files until you delete it.
-
-5) Your Choices and Controls
-
-You can:
-
-    Grant or revoke Health Connect permissions at any time in Health Connect settings
-    Disconnect your Google account using your device’s Google account settings or by revoking access in your Google Account
-    Delete exported spreadsheets/rows and CSV files at any time
-    Uninstall the app to remove locally stored preferences
-
-6) Security
-
-We take reasonable measures to protect information processed by the app. However, no method of electronic storage or transmission is 100% secure. You are responsible for securing access to your device and your Google account.
-7) Children’s Privacy
-
-This app is not intended for children under the age of 13 (or the minimum age required in your jurisdiction). We do not knowingly collect personal information from children.
-8) Changes to This Policy
-
-We may update this Privacy Policy from time to time. We will update the “Effective date” above and, where appropriate, provide additional notice within the app or on the store listing.
-9) Contact Us
-
-If you have questions about this Privacy Policy or the app’s data practices, contact:
-
-teqxnology@gmail.com
+<h2>11) Contact Us</h2>
+<p>If you have questions about this Privacy Policy or the app’s data practices, contact:</p>
+<p><a href="mailto:teqxnology@gmail.com">teqxnology@gmail.com</a></p>
+</main>
+</body>
+</html>
