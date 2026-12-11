@@ -21,11 +21,11 @@
 <body>
 <main>
 <h1>Privacy Policy – Health Data Export</h1>
-<p class="meta">Effective date: 2026-12-06 (previous version: 2026-02-20)</p>
+<p class="meta">Effective date: 2026-12-10 (previous version: 2026-12-06)</p>
 <p class="meta">Developer: Teqxnology (“we”, “us”, “our”)</p>
 <p class="meta">Contact: <a href="mailto:teqxnology@gmail.com">teqxnology@gmail.com</a></p>
 
-<p>Health Data Export helps you export your health information from Health Connect to your Google Sheets account and/or to CSV files on your device. If you turn it on, the optional AI Insights feature also writes short summaries of your health data (see section 1e).</p>
+<p>Health Data Export helps you export your health information from Health Connect to your Google Sheets account and/or to CSV files on your device. If you turn it on, the optional AI Insights feature also writes short summaries of your health data (see section 1e). To improve the app, it can also send anonymous usage data and crash reports, which you can turn off (see section 1g).</p>
 
 <h2>1) Information We Collect</h2>
 
@@ -57,7 +57,9 @@
   <li>Export frequency settings (if enabled)</li>
   <li>Last export timestamps</li>
   <li>Purchase status/entitlement (if you purchase premium features)</li>
-  <li>If you use AI Insights: your goals, your goal note, your consent choice and your past insights</li>
+  <li>If you use AI Insights: your goals, your goal note, your consent choice, your past insights and whether you rated each one helpful</li>
+  <li>Your age range and gender, if you choose to set them (see section 1f)</li>
+  <li>Whether “Share anonymous usage data” is on</li>
 </ul>
 <p>These settings are stored locally on your device.</p>
 
@@ -67,11 +69,30 @@
 <h3>e) AI Insights (optional)</h3>
 <p>AI Insights is an optional, paid feature that writes a short summary of your health and fitness data. It is off until you agree to it in the app.</p>
 <ul>
-  <li><strong>What is sent.</strong> The app computes summary figures on your phone from the Health Connect data types you chose to export, such as average daily steps, average sleep duration and sleep stages, average resting heart rate and heart rate variability, weight change, workouts, distance, calories, hydration and nutrition, compared with the previous period. It also sends the goals and goal note you enter.</li>
+  <li><strong>What is sent.</strong> The app computes summary figures on your phone from the Health Connect data types you chose to export, such as average daily steps, average sleep duration and sleep stages, average resting heart rate and heart rate variability, weight change, workouts, distance, calories, hydration and nutrition, compared with the previous period. It also sends the goals and goal note you enter and, if you set them in Settings → General, your age range and gender (female or male only), so the insight can compare your numbers with what is typical for people like you.</li>
   <li><strong>What is never sent.</strong> Your individual Health Connect records, exact times, name, email address, Google account, spreadsheet, location or device identifiers.</li>
   <li><strong>Where it goes.</strong> The summary is sent over an encrypted connection (HTTPS) to our server, which runs on Cloudflare, and from there to Anthropic, PBC, whose Claude AI writes your insight. The insight is sent back to your phone.</li>
   <li><strong>App check.</strong> To protect the service, the app also sends a Google Play Integrity token, which our server checks with Google to confirm the request comes from the genuine app.</li>
 </ul>
+
+<h3>f) Age range and gender (optional)</h3>
+<p>You can choose to set your age range (for example 35–44) and gender in Settings → General. Both are optional and can be left on “Prefer not to say”. They are stored on your device and used:</p>
+<ul>
+  <li>by AI Insights, if you turned it on, as described in section 1e; and</li>
+  <li>as categories in anonymous usage data, if “Share anonymous usage data” is on (section 1g).</li>
+</ul>
+<p>You can change or clear them at any time. We never ask for your date of birth.</p>
+
+<h3>g) Anonymous usage data and crash reports (optional)</h3>
+<p>If “Share anonymous usage data” is on (Settings → Privacy; it is on by default), the app uses Google Firebase (Google Analytics for Firebase and Firebase Crashlytics) to send us:</p>
+<ul>
+  <li><strong>Usage events</strong>, such as which screens and features are used, whether an export or purchase succeeded, failed or was cancelled (with a short error category), how long an export took (in ranges), whether you turned AI Insights on, and how you rated an insight.</li>
+  <li><strong>Settings as categories</strong>, such as your plan (free or premium), whether Auto Export is on and how often, how many goals you set (not the targets), and your age range and gender if you set them.</li>
+  <li><strong>Crash reports and diagnostics</strong>: technical details when the app crashes or freezes, such as the code location and app state.</li>
+  <li><strong>Device and app information</strong>: device model, Android version, app version, language, approximate country (from your IP address, which Google does not keep), and a random app-instance identifier created by Firebase.</li>
+</ul>
+<p>Usage data <strong>never includes</strong> your health data or health values, goal targets or goal note, your insights, your name, email address, Google account, spreadsheet ID or name, or file names. Which health data categories you export is not sent, only how many. The app does not collect the advertising ID and does not use this data for advertising or ad personalization.</p>
+<p>You can turn this off at any time in Settings → Privacy → “Share anonymous usage data”. When it is off, no usage data or crash reports are sent.</p>
 
 <h2>2) How We Use Information</h2>
 <p>We use the information described above to:</p>
@@ -82,6 +103,7 @@
   <li>Enable premium features you have purchased</li>
   <li>Write the AI insights you request, if you turned on AI Insights, and apply its usage limits</li>
   <li>Improve app stability (e.g., showing errors if export fails)</li>
+  <li>If “Share anonymous usage data” is on: understand which features are used, find and fix crashes and failed exports, and improve the app and its premium offers</li>
 </ul>
 <p>We do not use your health data for advertising, and we do not use it to decide credit, insurance, lending or employment.</p>
 
@@ -99,11 +121,14 @@
 </ul>
 <p>We share health data with these providers only with your explicit consent, given in the app before your first insight.</p>
 
-<h3>c) No sale of personal data</h3>
+<h3>c) Service provider for usage data and crash reports</h3>
+<p>If “Share anonymous usage data” is on, the data described in section 1g is processed on our behalf by <strong>Google LLC</strong> (Google Analytics for Firebase and Firebase Crashlytics), under Google’s data processing terms. It contains no health data. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+
+<h3>d) No sale of personal data</h3>
 <p>We do not sell your personal data or health data.</p>
 
-<h3>d) No analytics or advertising</h3>
-<p>We do not share your health data with third-party analytics or advertising networks or with data brokers. No person at Teqxnology reads your health data.</p>
+<h3>e) No advertising</h3>
+<p>We do not share your health data with analytics providers, advertising networks or data brokers. The anonymous usage data in section 1g contains no health data and is not used for advertising. No person at Teqxnology reads your health data.</p>
 
 <h2>4) Data Storage and Retention</h2>
 <ul>
@@ -111,6 +136,7 @@
   <li>The app stores settings, goals and past insights locally on your device until you delete them, uninstall the app or clear app data.</li>
   <li>Exported data remains in your Google Sheet and/or CSV files until you delete it.</li>
   <li>AI Insights: our server does not store your summaries or insights. It keeps only a count of how many insights you used today and this month, under a random identifier, to apply usage limits. Anthropic deletes the data it receives within 30 days, as described in section 3b.</li>
+  <li>Anonymous usage data is kept by Google Analytics for Firebase for up to 14 months, and crash reports by Firebase Crashlytics for up to 90 days, then deleted.</li>
 </ul>
 
 <h2>5) Your Choices and Controls</h2>
@@ -121,12 +147,14 @@
   <li>Delete exported spreadsheets/rows and CSV files at any time</li>
   <li>Turn AI Insights off at any time in the app (Settings → Insights); no data is sent while it is off</li>
   <li>Use “Delete my AI data” in the app to delete your saved insights, goals and goal note from your phone and your usage counters from our server</li>
+  <li>Change or clear your age range and gender at any time in Settings → General</li>
+  <li>Turn off anonymous usage data and crash reports at any time in Settings → Privacy</li>
   <li>Email us at <a href="mailto:teqxnology@gmail.com">teqxnology@gmail.com</a> to ask about or delete your data</li>
   <li>Uninstall the app to remove locally stored preferences</li>
 </ul>
 
 <h2>6) Security</h2>
-<p>We take reasonable measures to protect information processed by the app. Data sent by the app to Google Sheets and to the AI Insights service is encrypted in transit (HTTPS). However, no method of electronic storage or transmission is 100% secure. You are responsible for securing access to your device and your Google account.</p>
+<p>We take reasonable measures to protect information processed by the app. Data sent by the app to Google Sheets, to the AI Insights service and to Firebase is encrypted in transit (HTTPS). However, no method of electronic storage or transmission is 100% secure. You are responsible for securing access to your device and your Google account.</p>
 
 <h2>7) Not Medical Advice</h2>
 <p>Health Data Export and its AI insights are for general wellness only. The app is not a medical device and does not diagnose, treat, cure or prevent any medical condition. Talk to a healthcare professional for medical advice, diagnosis or treatment.</p>
